@@ -77,6 +77,6 @@ yarn lint
 git pull origin feature/new-feature
 ```
 
-작업이 모두 끝나면 `develop` 브랜치로 `merge request` 를 보낸다.
+작업이 모두 끝나면 리뷰어를 지정하여 `develop` 브랜치로 `merge request` 를 보낸다.
 
-> 머지 리퀘스트를 보내기 전, 한번 더 코드를 꼼꼼히 체크한다.
+> 머지 리퀘스트를 보내기 전, `yarn storybook` 과 `yarn dev` 로 실행이 잘 되는지, `yarn lint` 로 문법에 이상이 없는지 한번 더 꼼꼼히 체크한다.
